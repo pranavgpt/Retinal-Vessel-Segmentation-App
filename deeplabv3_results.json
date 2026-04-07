@@ -1,0 +1,9 @@
+{
+    "model": "DeepLabV3-ResNet50",
+    "f1_score": 0.6756082878140663,
+    "iou": 0.5101272392432613,
+    "auc_roc": 0.9486954292342593,
+    "best_epoch": 12,
+    "best_validation_f1": 0.6400702094478622,
+    "total_epochs_trained": 17
+}

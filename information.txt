@@ -1,0 +1,26 @@
+UTNET                         UTNET_1.pth
+
+FINE TUNING UTNET MODEL       Fine_Utnet_2.pth
+
+SA-UNet                       SA-UNet_3.pth         
+
+UTNet 1st go                  UTNet_again_4.pth
+
+UNeXt                         UNeXt_5.pth
+
+UNET++                        UNET_pp_6.pth
+
+R2UNET                        R2UNET_7.pth
+
+ATTENTION U-NET               ATTENTION_U-NET_8.pth
+
+DeepLabv3                     DEEPLABV3_OPTIMIZED.pth
+
+
+
+ENSEMBLE MODELS
+
+Fine-tuned UTNet + SA-UNet + DeepLabV3
+UNet++ + R2U-Net + SA-UNet
+UTNet + R2U-Net + DeepLabV3
+Fine-tuned UTNet + UNeXt + UNet++

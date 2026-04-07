@@ -1,0 +1,13 @@
+[server]
+# Disable file watcher to prevent PyTorch compatibility issues
+fileWatcherType = "none"
+
+# Optional: Disable CORS protection for local development
+enableCORS = false
+
+# Optional: Disable XSS protection for local development  
+enableXsrfProtection = false
+
+[global]
+# Suppress deprecation warnings
+showWarningOnDirectExecution = false

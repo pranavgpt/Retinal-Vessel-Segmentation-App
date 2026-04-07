@@ -1,0 +1,8 @@
+streamlit>=1.37.0
+numpy>=1.26.0
+pillow>=10.2.0
+opencv-python>=4.9.0.80
+torch>=2.2.0
+torchvision>=0.17.0
+segmentation-models-pytorch>=0.3.3
+timm>=0.9.12

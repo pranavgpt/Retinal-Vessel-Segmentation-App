@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Models and Large Weights
+*.pth
+*.pkl
+*.h5
+
+# Data and Assets
+Data/
+augmented_data/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
